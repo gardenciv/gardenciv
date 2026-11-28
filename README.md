@@ -15,4 +15,4 @@
   
 i ❤️ garden civ!!!<br>
 17 lesbian `taken 9.21`<br>
-sign mi [ata](https://partyperson.atabook.org/) and read [fluffle]()</br>
+sign mi [ata](https://partyperson.atabook.org/) and read [fluffle](https://fluffle.cc/freakazoid)</br>
