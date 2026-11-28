@@ -1,11 +1,8 @@
 <p align="right">
-<p><img  align="left" width="40%" height="auto" src="https://file.garden/aVPIHYC0BH5GKgXo/knight%20card.png"/>
+<p><img align="left" width="30%" height="auto" src="https://file.garden/aVPIHYC0BH5GKgXo/knight%20card.png"/></p>
 
 <div align="right">
 
-<div>⠀⠀⠀⠀⠀⠀⠀⠀⠀</div>
-<div>⠀⠀⠀⠀⠀⠀⠀⠀⠀</div>
-<div>⠀⠀⠀⠀⠀⠀⠀⠀⠀</div>
 <div>⠀⠀⠀⠀⠀⠀⠀⠀⠀</div>
 <div>⠀⠀⠀⠀⠀⠀⠀⠀⠀</div>
 <div>⠀⠀⠀⠀⠀⠀⠀⠀⠀</div>
