@@ -18,6 +18,6 @@ kelsey 🌷 they/them<br>
 
 17 lesbian `taken 9.21`<br>
 
-enfp sp749 (,; ⩌ ;,)<br>
+enfp sp974 (,; ⩌ ;,)<br>
 
 [atabook](https://partyperson.atabook.org/) [fluffle](https://fluffle.cc/freakazoid)</br>
