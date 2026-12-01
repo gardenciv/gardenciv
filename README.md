@@ -8,11 +8,15 @@
 <div>⠀⠀⠀⠀⠀⠀⠀⠀⠀</div>
 <div>⠀⠀⠀⠀⠀⠀⠀⠀⠀</div>
 <div>⠀⠀⠀⠀⠀⠀⠀⠀⠀</div>
-<div>⠀⠀⠀⠀⠀⠀⠀⠀⠀</div>
-<div>⠀⠀⠀⠀⠀⠀⠀⠀⠀</div>
 
 <div align="center">
   
 i ❤️ garden civ!!!<br>
+
+kelsey 🌷 they/them<br>
+
 17 lesbian `taken 9.21`<br>
-sign mi [ata](https://partyperson.atabook.org/) and read [fluffle](https://fluffle.cc/freakazoid)</br>
+
+enfp sp749 (,; ⩌ ;,)<br>
+
+[atabook](https://partyperson.atabook.org/) [fluffle](https://fluffle.cc/freakazoid)</br>
