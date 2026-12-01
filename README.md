@@ -6,8 +6,6 @@
 <div>⠀⠀⠀⠀⠀⠀⠀⠀⠀</div>
 <div>⠀⠀⠀⠀⠀⠀⠀⠀⠀</div>
 <div>⠀⠀⠀⠀⠀⠀⠀⠀⠀</div>
-<div>⠀⠀⠀⠀⠀⠀⠀⠀⠀</div>
-<div>⠀⠀⠀⠀⠀⠀⠀⠀⠀</div>
 
 <div align="center">
   
@@ -15,7 +13,7 @@ i ❤️ garden civ!!!<br>
 
 <br>
 
-**kelsey** 🌷 they/them<br>
+kelsey 🌷 they/them<br>
 
 17 lesbian `taken 9.21`<br>
 
