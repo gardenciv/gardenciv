@@ -20,4 +20,4 @@ kelsey 🌷 they/them<br>
 
 enfp sp974 (,; ⩌ ;,)<br>
 
-[atabook](https://partyperson.atabook.org/) [fluffle](https://fluffle.cc/freakazoid)</br>
+[atabook](https://partyperson.atabook.org/) [fluffle](https://fluffle.cc/acidmall59)</br>
